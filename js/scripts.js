@@ -855,3 +855,192 @@ document.querySelectorAll("img").forEach((img) => {
 document.fonts.ready.then(() => {
   document.body.classList.add("fonts-loaded");
 });
+
+// Hero water reveal
+const heroWater = document.querySelector(".hero");
+const heroWaterCanvas = heroWater?.querySelector(".hero__water-canvas");
+const heroWaterDesktop = window.matchMedia(
+  "(min-width: 1280px) and (pointer: fine)",
+);
+
+if (heroWater && heroWaterCanvas) {
+  const ctx = heroWaterCanvas.getContext("2d");
+
+  if (ctx) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const maskColor =
+      getComputedStyle(heroWater)
+        .getPropertyValue("--hero-mask-color")
+        .trim() || "#010e1c";
+    const stamps = [];
+    let width = 0;
+    let height = 0;
+    let lastX = null;
+    let lastY = null;
+    let waterFrameId = null;
+
+    function resizeHeroCanvas() {
+      if (!heroWaterDesktop.matches) return;
+      const rect = heroWater.getBoundingClientRect();
+      width = rect.width;
+      height = rect.height;
+      heroWaterCanvas.width = Math.round(width * dpr);
+      heroWaterCanvas.height = Math.round(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.globalCompositeOperation = "source-over";
+      ctx.fillStyle = maskColor;
+      ctx.fillRect(0, 0, width, height);
+    }
+
+    function addStamp(x, y) {
+      if (stamps.length >= 48) stamps.shift();
+      stamps.push({
+        x,
+        y,
+        born: performance.now(),
+        seed: Math.random() * Math.PI * 2,
+        radius: 76 * (0.75 + Math.random() * 0.5),
+      });
+    }
+
+    function addStampsAlongPath(x, y) {
+      if (lastX === null) {
+        addStamp(x, y);
+      } else {
+        const dx = x - lastX;
+        const dy = y - lastY;
+        const distance = Math.hypot(dx, dy);
+        const steps = Math.max(1, Math.ceil(distance / 14));
+
+        for (let i = 1; i <= steps; i++) {
+          addStamp(lastX + (dx * i) / steps, lastY + (dy * i) / steps);
+        }
+      }
+      lastX = x;
+      lastY = y;
+    }
+
+    function carveWaterShape(stamp, progress) {
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const radius = 8 + (stamp.radius - 8) * eased;
+      const alpha = 1 - progress * progress;
+      const gradient = ctx.createRadialGradient(
+        stamp.x,
+        stamp.y,
+        radius * 0.18,
+        stamp.x,
+        stamp.y,
+        radius,
+      );
+      gradient.addColorStop(0, `rgba(0, 0, 0, ${0.96 * alpha})`);
+      gradient.addColorStop(0.72, `rgba(0, 0, 0, ${0.82 * alpha})`);
+      gradient.addColorStop(1, "rgba(0, 0, 0, 0)");
+
+      ctx.fillStyle = gradient;
+      ctx.beginPath();
+
+      for (let i = 0; i <= 32; i++) {
+        const angle = (i / 32) * Math.PI * 2;
+        const wobble =
+          0.82 +
+          0.12 * Math.sin(angle * 3 + stamp.seed) +
+          0.07 * Math.sin(angle * 7 + stamp.seed * 2.1) +
+          0.04 * Math.sin(angle * 13 + stamp.seed * 0.7);
+        const shapedRadius = radius * wobble;
+        const x = stamp.x + Math.cos(angle) * shapedRadius;
+        const y = stamp.y + Math.sin(angle) * shapedRadius;
+
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+
+      ctx.closePath();
+      ctx.fill();
+
+      if (progress < 0.8) {
+        const ringRadius = radius * (1.15 + progress * 0.35);
+        ctx.strokeStyle = `rgba(0, 0, 0, ${(1 - progress) * 0.06})`;
+        ctx.lineWidth = 0.5;
+        ctx.beginPath();
+        ctx.arc(stamp.x, stamp.y, ringRadius, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+    }
+
+    function animateWater(now) {
+      waterFrameId = null;
+      ctx.globalCompositeOperation = "source-over";
+      ctx.fillStyle = maskColor;
+      ctx.fillRect(0, 0, width, height);
+      ctx.globalCompositeOperation = "destination-out";
+
+      for (let i = stamps.length - 1; i >= 0; i--) {
+        const progress = (now - stamps[i].born) / 900;
+
+        if (progress >= 1) {
+          stamps.splice(i, 1);
+          continue;
+        }
+
+        carveWaterShape(stamps[i], progress);
+      }
+
+      if (stamps.length) {
+        waterFrameId = requestAnimationFrame(animateWater);
+      }
+    }
+
+    function startWaterAnimation() {
+      if (waterFrameId === null) {
+        waterFrameId = requestAnimationFrame(animateWater);
+      }
+    }
+
+    function getPointerPosition(event) {
+      const rect = heroWater.getBoundingClientRect();
+      return {
+        x: event.clientX - rect.left,
+        y: event.clientY - rect.top,
+      };
+    }
+
+    resizeHeroCanvas();
+    window.addEventListener("resize", resizeHeroCanvas);
+    heroWaterDesktop.addEventListener("change", resizeHeroCanvas);
+
+    heroWater.addEventListener("pointerenter", (event) => {
+      if (!heroWaterDesktop.matches) return;
+      const point = getPointerPosition(event);
+      lastX = point.x;
+      lastY = point.y;
+      addStamp(point.x, point.y);
+      startWaterAnimation();
+    });
+
+    heroWater.addEventListener("pointermove", (event) => {
+      if (!heroWaterDesktop.matches) return;
+      const point = getPointerPosition(event);
+      addStampsAlongPath(point.x, point.y);
+      startWaterAnimation();
+    });
+
+    heroWater.addEventListener("pointerleave", () => {
+      lastX = null;
+      lastY = null;
+      stamps.splice(0);
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState !== "hidden") return;
+
+      if (waterFrameId !== null) {
+        cancelAnimationFrame(waterFrameId);
+        waterFrameId = null;
+      }
+
+      stamps.splice(0);
+      lastX = null;
+      lastY = null;
+    });
+  }
+}

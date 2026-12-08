@@ -49,7 +49,7 @@
     />
     <meta
       property="og:image:alt"
-      content="APSARA EAST — your gateway to Southeast Asia"
+      content="APSARA EAST – your gateway to Southeast Asia"
     />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -73,7 +73,7 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/style.css?v=27112062040" />
+    <link rel="stylesheet" href="css/style.css?v=081220260309" />
     <link
       rel="alternate"
       hreflang="ru"
@@ -95,6 +95,12 @@
       href="https://apsaracambodia.com/index.html"
     />
     <link rel="preload" as="image" href="img/hero.webp" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      href="img/hero-grad.webp"
+      fetchpriority="high"
+    />
   </head>
 
   <body>
@@ -114,6 +120,11 @@
         </div>
         <nav class="header__nav" aria-label="Main navigation">
           <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a class="header__nav-link" onclick="closeMenu()" href="#how">
+                How it works
+              </a>
+            </li>
             <li class="header__nav-item">
               <a
                 class="header__nav-link"
@@ -308,20 +319,45 @@
     </header>
     <main translate="no">
       <section class="hero">
+        <div class="hero__photo" aria-hidden="true"></div>
+        <canvas class="hero__water-canvas" aria-hidden="true"></canvas>
         <div class="hero__container container">
-          <h1 class="hero__title reveal-x" data-delay="2">
-            Your <span class="hero__title-recolor">Gateway</span> to
-            <span class="hero__title-wrap"> Southeast Asia </span>
+          <h1 class="hero__title reveal-y" data-delay="2">
+            Cambodia Business Visa
+            <span class="hero__title-recolor">Assistance</span>
           </h1>
-          <h2 class="hero__subtitle reveal-x" data-delay="3">
-            Legal status, new market, a&nbsp;<span class="hero__subtitle-wrap"
-              >new life</span
+          <h3 class="hero__subtitle reveal-y" data-delay="3">
+            Professional guidance, document support, and a clear process for
+            your Cambodia business visa application.
+          </h3>
+          <div class="hero__actions">
+            <button
+              class="hero__button reveal-y"
+              type="button"
+              data-delay="4"
+              data-popup-open
             >
-            – it all starts with one simple form.
-          </h2>
-          <a class="hero__button reveal-x" data-delay="4" href="#services"
-            >Get Started</a
-          >
+              Get Started
+            </button>
+            <a
+              class="hero__packages-link reveal-y"
+              data-delay="5"
+              href="#services"
+            >
+              Compare packages
+            </a>
+          </div>
+          <p class="hero__trust-line reveal-y" data-delay="6">
+            Personal assistance · Clear service scope · Online consultations
+          </p>
+          <span class="hero__scroll-plane" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M21 3L14.5 21L10.8 13.2L3 9.5L21 3Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
         </div>
       </section>
 
@@ -508,45 +544,100 @@
         </div>
       </section>
 
+      <section class="how" id="how">
+        <div class="how__container container">
+          <h3 class="how__title reveal-y" data-delay="1">How it works</h3>
+          <p class="how__intro reveal-y" data-delay="2">
+            A clear process for getting your Cambodia visa application ready.
+          </p>
+          <ol class="how__steps">
+            <li class="how__step reveal-y" data-delay="3">
+              <span class="how__step-number" aria-hidden="true">01</span>
+              <div class="how__step-content">
+                <h3 class="how__step-title">Share your&nbsp;plans</h3>
+                <p class="how__step-text">
+                  Tell us about your situation and choose the support that fits
+                  your needs.
+                </p>
+              </div>
+            </li>
+            <li class="how__step reveal-y" data-delay="4">
+              <span class="how__step-number" aria-hidden="true">02</span>
+              <div class="how__step-content">
+                <h3 class="how__step-title">Review your&nbsp;case</h3>
+                <p class="how__step-text">
+                  We assess your details and outline the documents relevant to
+                  your application.
+                </p>
+              </div>
+            </li>
+            <li class="how__step reveal-y" data-delay="5">
+              <span class="how__step-number" aria-hidden="true">03</span>
+              <div class="how__step-content">
+                <h3 class="how__step-title">Prepare your&nbsp;documents</h3>
+                <p class="how__step-text">
+                  Get a personal checklist and guidance with document
+                  preparation and filing.
+                </p>
+              </div>
+            </li>
+            <li class="how__step reveal-y" data-delay="6">
+              <span class="how__step-number" aria-hidden="true">04</span>
+              <div class="how__step-content">
+                <h3 class="how__step-title">Follow your&nbsp;progress</h3>
+                <p class="how__step-text">
+                  Receive updates and guidance on the next steps as your case
+                  progresses.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <section class="services" id="services">
         <div class="services__container container">
-          <h2 class="services__title reveal-y" data-delay="1">
+          <h3 class="services__title reveal-y" data-delay="1">
             Pick a Package
-          </h2>
+          </h3>
+          <h4 class="services__subtitle reveal-y" data-delay="2">
+            Our team will review your request and explain the&nbsp;appropriate next
+            steps.
+          </h4>
           <div class="services__inner">
-            <article class="service__card reveal-y" data-delay="1">
-              <p class="service__card-badge reveal-y" data-delay="2">BASIC</p>
-              <h3 class="service__card-title reveal-y" data-delay="3">
+            <article class="service__card reveal-y" data-delay="3">
+              <p class="service__card-badge reveal-y" data-delay="4">BASIC</p>
+              <h3 class="service__card-title reveal-y" data-delay="5">
                 Standart
               </h3>
-              <p class="service__card-subtitle reveal-y" data-delay="4">
+              <p class="service__card-subtitle reveal-y" data-delay="6">
                 Cambodia visa processing: 30+ days
               </p>
               <ul class="service__card-list">
-                <li class="service__card-item reveal-y" data-delay="1">
+                <li class="service__card-item reveal-y" data-delay="7">
                   Consultation and case assessment
                 </li>
-                <li class="service__card-item reveal-y" data-delay="2">
+                <li class="service__card-item reveal-y" data-delay="8">
                   Personal document checklist
                 </li>
-                <li class="service__card-item reveal-y" data-delay="3">
+                <li class="service__card-item reveal-y" data-delay="9">
                   Document review and preparation
                 </li>
-                <li class="service__card-item reveal-y" data-delay="4">
+                <li class="service__card-item reveal-y" data-delay="10">
                   Application filing and timeline tracking
                 </li>
-                <li class="service__card-item reveal-y" data-delay="5">
+                <li class="service__card-item reveal-y" data-delay="11">
                   Receiving your visa
                 </li>
                 <li
                   class="service__card-item service__card-item--disabled reveal-y"
-                  data-delay="6"
+                  data-delay="12"
                 >
                   Bank account opening
                 </li>
                 <li
                   class="service__card-item reveal-y service__card-item--disabled"
-                  data-delay="7"
+                  data-delay="13"
                 >
                   Settling-in support
                 </li>
@@ -554,7 +645,7 @@
               <button
                 class="service__button reveal-y"
                 type="button"
-                data-delay="8"
+                data-delay="13"
                 data-popup-open
                 data-service="Standart"
               >
@@ -563,42 +654,42 @@
             </article>
             <article
               class="service__card service__card--invert reveal-y"
-              data-delay="2"
+              data-delay="4"
             >
-              <p class="service__card-badge reveal-y" data-delay="3">EXPRESS</p>
-              <h3 class="service__card-title reveal-y" data-delay="4">
+              <p class="service__card-badge reveal-y" data-delay="5">EXPRESS</p>
+              <h3 class="service__card-title reveal-y" data-delay="6">
                 Standart+
               </h3>
-              <p class="service__card-subtitle reveal-y" data-delay="5">
+              <p class="service__card-subtitle reveal-y" data-delay="7">
                 Cambodia visa processing: up to 14 days
               </p>
               <ul class="service__card-list">
-                <li class="service__card-item reveal-y" data-delay="1">
+                <li class="service__card-item reveal-y" data-delay="8">
                   Everything in «Standart»
                 </li>
-                <li class="service__card-item reveal-y" data-delay="2">
+                <li class="service__card-item reveal-y" data-delay="9">
                   Priority support
                 </li>
-                <li class="service__card-item reveal-y" data-delay="3">
+                <li class="service__card-item reveal-y" data-delay="10">
                   Verification assistance
                 </li>
-                <li class="service__card-item reveal-y" data-delay="4">
+                <li class="service__card-item reveal-y" data-delay="11">
                   Bank account consultation
                 </li>
-                <li class="service__card-item reveal-y" data-delay="5">
+                <li class="service__card-item reveal-y" data-delay="12">
                   Business registration advice
                 </li>
-                <li class="service__card-item reveal-y" data-delay="6">
+                <li class="service__card-item reveal-y" data-delay="13">
                   Help choosing the right bank
                 </li>
-                <li class="service__card-item reveal-y" data-delay="7">
+                <li class="service__card-item reveal-y" data-delay="14">
                   Basic settling-in support
                 </li>
               </ul>
               <button
                 class="service__button reveal-y"
                 type="button"
-                data-delay="8"
+                data-delay="14"
                 data-popup-open
                 data-service="Standart+"
               >
@@ -606,17 +697,35 @@
               </button>
             </article>
           </div>
+          <p class="services__note reveal-y" data-delay="1">
+            Timelines are the consulting service’s target processing period –
+            not the validity of the visa and not a government processing time.
+            The period starts once your documents are complete and the service
+            fee is confirmed, and can be affected by document quality,
+            additional requests from the authorities and your case specifics.
+            Visa approval is decided solely by the Cambodian authorities and is
+            not guaranteed.
+          </p>
         </div>
       </section>
 
       <section class="qr">
         <div class="qr__container">
-          <h3 class="qr__title reveal-y" data-delay="1">Consultation</h3>
+          <h3
+            class="qr__title qr__title--with-subtitle reveal-y"
+            data-delay="1"
+          >
+            Consultation
+          </h3>
+          <p class="qr__subtitle reveal-y" data-delay="2">
+            Scan to connect with our team directly for prompt, personalized
+            support.
+          </p>
           <div class="qr__inner">
             <article class="qr__card">
               <img
                 class="qr__card-img reveal-y"
-                data-delay="2"
+                data-delay="3"
                 src="img/qr_tg.webp"
                 width="250"
                 height="250"
@@ -625,10 +734,10 @@
               />
               <a
                 class="qr__card-link qr__card-link--telegram reveal-y"
-                data-delay="3"
+                data-delay="4"
                 href="https://t.me/ApsaraEast_bot"
                 aria-label="Telegram"
-                ><span class="qr__card-label reveal-y" data-delay="4"
+                ><span class="qr__card-label reveal-y" data-delay="5"
                   >Telegram</span
                 ></a
               >
@@ -636,7 +745,7 @@
             <article class="qr__card">
               <img
                 class="qr__card-img reveal-y"
-                data-delay="3"
+                data-delay="4"
                 src="img/qr_wa.webp"
                 width="250"
                 height="250"
@@ -645,10 +754,10 @@
               />
               <a
                 class="qr__card-link qr__card-link--whatsapp reveal-y"
-                data-delay="4"
+                data-delay="5"
                 href="https://wa.me/message/EDSLB5P6C24VM1"
                 aria-label="Whatsapp"
-                ><span class="qr__card-label reveal-y" data-delay="5"
+                ><span class="qr__card-label reveal-y" data-delay="6"
                   >Whatsapp</span
                 ></a
               >
@@ -1362,9 +1471,9 @@
           </button>
           <div class="popup__content">
             <aside class="popup__aside">
-              <h2 class="popup__title" id="popup-title">
+              <h3 class="popup__title" id="popup-title">
                 Let's discuss your Cambodia visa details
-              </h2>
+              </h3>
               <ul class="popup__features">
                 <li class="popup__feature">
                   <img
@@ -1421,7 +1530,7 @@
                 <div class="form__card-row">
                   <div class="form__card-group">
                     <label class="form__card-label" for="name"
-                      >First Name<span class="label-required">*</span></label
+                      >First Name<span class="label-required"> *</span></label
                     >
                     <input
                       class="form__card-input"
@@ -1436,7 +1545,7 @@
                   </div>
                   <div class="form__card-group">
                     <label class="form__card-label" for="surname"
-                      >Last Name<span class="label-required">*</span></label
+                      >Last Name<span class="label-required"> *</span></label
                     >
                     <input
                       class="form__card-input"
@@ -1453,7 +1562,7 @@
 
                 <div class="form__card-group">
                   <label class="form__card-label" for="email"
-                    >Email<span class="label-required">*</span></label
+                    >Email<span class="label-required"> *</span></label
                   >
                   <input
                     class="form__card-input"
@@ -1481,7 +1590,7 @@
 
                 <div class="form__card-group">
                   <label class="form__card-label" for="phone"
-                    >Phone Number<span class="label-required">*</span></label
+                    >Phone Number<span class="label-required"> *</span></label
                   >
                   <input
                     class="form__card-input"
@@ -1506,7 +1615,7 @@
 
                 <div class="form__card-group">
                   <label class="form__card-label" for="country-input">
-                    Country<span class="label-required">*</span>
+                    Country<span class="label-required"> *</span>
                   </label>
                   <div
                     class="form__card-wrap custom-select"
@@ -1531,8 +1640,8 @@
 
                 <div class="form__card-group">
                   <label class="form__card-label" id="service-label"
-                    >Select a Service Package<span class="label-required"
-                      >*</span
+                    >Select a Service Package<span class="label-required">
+                      *</span
                     ></label
                   >
                   <div
@@ -1644,6 +1753,29 @@
                   </fieldset>
                 </div>
 
+                <div class="form__consent">
+                  <input
+                    class="form__consent-checkbox"
+                    type="checkbox"
+                    id="privacy-consent"
+                    name="privacy_consent"
+                    value="yes"
+                    required
+                  />
+                  <div class="form__consent-copy">
+                    <label for="privacy-consent">
+                      I agree to the processing of my personal data so APSARA
+                      EAST can contact me about my request.
+                    </label>
+                    <a
+                      href="privacy.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Privacy Policy</a
+                    >
+                  </div>
+                </div>
+
                 <button class="form__card-submit" type="submit">
                   <svg
                     width="24"
@@ -1660,10 +1792,6 @@
                   </svg>
                   Submit
                 </button>
-                <p class="form__card-note">
-                  By clicking "Submit", you consent to&nbsp;the&nbsp;processing
-                  of your personal data for the purpose of contacting you.
-                </p>
               </form>
             </div>
           </div>
@@ -1897,6 +2025,18 @@
         </div>
 
         <div class="footer__bottom">
+          <p class="footer__privacy">
+            <strong>Privacy:</strong> we use the details you share to respond to
+            your request and provide our service. We request documents only
+            after you agree to work with us. Read&nbsp;our&nbsp;<a
+              href="privacy.html"
+              >Privacy&nbsp;Policy</a
+            >.
+          </p>
+          <p class="footer__privacy">
+            <strong>APSARA EAST</strong> is a private consulting company and is not a government
+            body. We only facilitates and assists with the application process.
+          </p>
           <p class="footer__copyright">
             © 2026 Apsara East. All rights reserved
           </p>
@@ -1904,7 +2044,7 @@
       </div>
     </footer>
 
-    <script src="js/scripts.js?v=27112062040"></script>
+    <script src="js/scripts.js?v=081220260309"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",

@@ -36,6 +36,9 @@ body {
 }
 
 //scroll-margin-top
+#how {
+	scroll-margin-top: 182px;
+}
 #about {
   scroll-margin-top: 77px;
 }
@@ -113,7 +116,7 @@ body {
       position: relative;
       display: flex;
       gap: 32px;
-      padding: 0px 94px 20px;
+	padding: 0px 85px 20px;
       .popup__aside {
         flex: 0.8 1 0;
         min-width: 0;
@@ -424,6 +427,51 @@ body {
               max-width: 352px;
             }
           }
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          .form__consent {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	display: flex;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	place-items: center;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	gap: 10px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	width: 100%;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	margin-top: 14px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	color: $text-color--dark;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	font-family: $main-font;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	font-size: 12px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	font-weight: 500;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	line-height: 1.45;
+																																																																																																																																																																																																																																																																
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	.form__consent-checkbox {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		flex: 0 0 18px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		width: 18px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		height: 18px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		margin-top: 1px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		accent-color: $main-color;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		cursor: pointer;
+																																																																																																																																																																																																																																																																
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		&:focus-visible {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			outline: 2px solid $text-color--dark;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			outline-offset: 3px;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		}
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	}
+																																																																																																																																																																																																																																																																
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	.form__consent-copy {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		display: inline;
+																																																																																																																																																																																																																																																																
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		a {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			color: $text-color--dark;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			font-weight: 700;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			text-decoration: underline;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			text-underline-offset: 2px;
+																																																																																																																																																																																																																																																																
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			&:hover {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          				color: $main-color;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          			}
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		}
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	}
+																																																																																																																																																																																																																																																																
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	label {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          		cursor: pointer;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	}
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          }
           .hp-field,
           .hp-field input,
           .honey,
@@ -745,98 +793,261 @@ header {
 }
 
 .hero {
-  min-height: 100vh; /* fallback */
+  min-height: 100vh; // fallback
   min-height: 100svh;
   display: flex;
-  height: var(--hero-height);
-  background-image: url("../img/hero.webp");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  --hero-mask-color: #{$sec-color};
+  background: $sec-color;
   margin-bottom: 106px;
+
+  .hero__photo {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: url("../img/hero.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .hero__water-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
   .hero__container {
     width: calc(100% - 80px);
     display: flex;
     flex-direction: column;
-    place-self: center;
+    place-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 2;
     .hero__title {
       max-width: 718px;
       color: $not-white;
-      font-size: 65px;
+      font-size: 77px;
       font-family: $sec-font;
       font-weight: 700;
       font-style: normal;
       line-height: 1.2;
-      letter-spacing: 0px;
+      letter-spacing: 0;
       margin-bottom: 8px;
       .hero__title-recolor {
         color: $main-color;
       }
+
       .hero__title-wrap {
         display: inline-block;
       }
+
       &:lang(uk) {
         max-width: 724px;
       }
     }
+
     .hero__subtitle {
-      max-width: 500px;
-      color: $not-white;
-      font-size: 19px;
+      max-width: 632px;
+      color: $text-color;
+      font-size: 20px;
       font-family: $main-font;
       font-weight: 500;
       font-style: normal;
       line-height: 1.5;
-      letter-spacing: 0px;
+      letter-spacing: 0;
       margin-bottom: 40px;
+
       &:lang(ru) {
         max-width: 478px;
       }
+
       .hero__subtitle-wrap {
         color: $main-color;
       }
     }
-    .hero__button {
+
+    .hero__actions {
       display: flex;
-      place-content: center;
-      place-items: center;
-      max-width: 300px;
-      color: #000000;
-      font-size: 18px;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+
+      .hero__button {
+        display: flex;
+        place-content: center;
+        place-items: center;
+        max-width: 300px;
+        color: #000;
+        font-size: 16px;
+        font-family: $main-font;
+        font-weight: 700;
+        font-style: normal;
+        line-height: 1.2;
+        letter-spacing: 0;
+        padding: 26px 70px;
+        background: $main-color;
+        border-radius: 15px;
+        border: none;
+        cursor: pointer;
+        touch-action: manipulation;
+        transition:
+          box-shadow 0.3s ease,
+          background-color 0.3s ease;
+
+        &,
+        &:link,
+        &:visited,
+        &:hover,
+        &:active,
+        &:focus {
+          color: #000;
+        }
+
+        &:hover {
+          background-color: $main-color;
+          box-shadow: inset 0 0 0 999px rgba(0, 0, 0, 0.15);
+        }
+
+        &:active {
+          box-shadow: inset 0 0 0 999px rgba(0, 0, 0, 0.2);
+        }
+      }
+
+      .hero__packages-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 24px 28px;
+        border: 1px solid rgba(255, 255, 255, 0.32);
+        border-radius: 15px;
+        color: $not-white;
+        font-size: 16px;
+        font-family: $main-font;
+        font-weight: 600;
+        line-height: 1.2;
+        text-decoration: none;
+        touch-action: manipulation;
+        transition:
+          background-color 0.2s ease,
+          border-color 0.2s ease;
+
+        &::after {
+          content: "↓";
+          font-size: 18px;
+          transition: transform 0.2s ease;
+        }
+
+        &:hover {
+          background-color: rgba(255, 255, 255, 0.06);
+          border-color: rgba(255, 255, 255, 0.72);
+
+          &::after {
+            transform: translateY(2px);
+          }
+        }
+
+        &:focus-visible {
+          outline: 2px solid $main-color;
+          outline-offset: 4px;
+        }
+      }
+    }
+
+    .hero__trust-line {
+      margin: 18px 0 0;
+      color: $text-color;
+      font-size: 14px;
       font-family: $main-font;
-      font-weight: 700;
-      font-style: normal;
-      line-height: 1.2;
-      letter-spacing: 0px;
-      padding: 25px;
-      background: $main-color;
-      border-radius: 15px;
-      border: none;
-      cursor: pointer;
-      touch-action: manipulation;
-      transition:
-        box-shadow 0.3s ease,
-        background-color 0.3s ease;
+      font-weight: 500;
+      line-height: 1.4;
+      text-align: center;
+    }
 
-      &,
-      &:link,
-      &:visited,
-      &:hover,
-      &:active,
-      &:focus {
-        color: black;
-      }
+    .hero__scroll-plane {
+      display: flex;
+      width: 24px;
+      height: 24px;
+      margin: 8px auto 0;
+      color: $text-color;
+      opacity: 0;
+      transform: translateY(-4px) rotate(135deg);
+      animation: hero-plane-scroll 3.6s ease-in-out infinite;
 
-      &:hover {
-        background-color: $main-color;
-        box-shadow: inset 0 0 0 999px rgba(0, 0, 0, 0.15);
-      }
-
-      &:active {
-        box-shadow: inset 0 0 0 999px rgba(0, 0, 0, 0.2);
+      svg {
+        width: 100%;
+        height: 100%;
       }
     }
   }
+}
+
+@keyframes hero-plane-scroll {
+  0%,
+  12% {
+    opacity: 0;
+    transform: translateY(-4px) rotate(135deg);
+  }
+
+  28% {
+    opacity: 0.75;
+    transform: translateY(-1px) rotate(135deg);
+  }
+
+  42% {
+    opacity: 1;
+    transform: translateY(5px) rotate(135deg);
+  }
+
+  68% {
+    opacity: 0.7;
+    transform: translateY(13px) rotate(135deg);
+  }
+
+  76%,
+  100% {
+    opacity: 0;
+    transform: translateY(18px) rotate(135deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero__container .hero__scroll-plane {
+    opacity: 0.7;
+    transform: translateY(5px) rotate(135deg);
+    animation: none;
+  }
+
+  .popup[open],
+  .popup[open]::backdrop {
+    animation: none;
+  }
+
+  .reveal-y,
+  .reveal-x,
+  .reveal-y.is-visible,
+  .reveal-x.is-visible,
+  .reveal-x.reveal-from-right.is-visible {
+    opacity: 1;
+    translate: none;
+    animation: none;
+  }
+}
+																																																																																																																																
+@media print {																																																																																																																														
+		.popup,
+		.header__burger,
+		.header__overlay {
+			display: none !important;
+    }
 }
 
 .about {
@@ -1042,19 +1253,121 @@ header {
   }
 }
 
+.how {
+	margin-bottom: 106px;
+	padding: 64px 0 70px;
+	background: $sec-color--light;
+	scroll-margin-top: 80px;
+
+	.how__container {
+		.how__title {
+			margin-bottom: 8px;
+			color: $not-white;
+			font-family: $main-font;
+			font-size: 48px;
+			font-weight: 700;
+			line-height: 1.2;
+			text-align: center;
+		}
+
+		.how__intro {
+			max-width: 620px;
+			margin: 0 auto;
+			color: $text-color;
+			font-family: $main-font;
+			font-size: 16px;
+			line-height: 1.5;
+			text-align: center;
+		}
+
+		.how__steps {
+			position: relative;
+			display: grid;
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+			gap: 24px;
+			margin: 56px 0 0;
+			padding: 0;
+			list-style: none;
+
+			&::before {
+				position: absolute;
+				top: 27px;
+				right: 0;
+				left: 0;
+				height: 1px;
+				background: rgba($main-color, 0.35);
+				content: "";
+			}
+
+			.how__step {
+				position: relative;
+				min-width: 0;
+			}
+
+			.how__step-number {
+				position: relative;
+				z-index: 1;
+				display: grid;
+				place-items: center;
+				width: 56px;
+				height: 56px;
+				margin-bottom: 24px;
+				border: 1px solid rgba($main-color, 0.75);
+				border-radius: 50%;
+				background: $sec-color--light;
+				color: $main-color;
+				font-family: $main-font;
+				font-size: 14px;
+				font-weight: 700;
+			}
+
+			.how__step-title {
+				margin-bottom: 10px;
+				color: $not-white;
+				font-family: $main-font;
+				font-size: 18px;
+				font-weight: 600;
+				line-height: 1.3;
+			}
+
+			.how__step-text {
+				max-width: 280px;
+				margin: 0;
+				color: $text-color;
+				font-family: $main-font;
+				font-size: 15px;
+				line-height: 1.55;
+			}
+		}
+	}
+}
+
 .services {
   margin-bottom: 106px;
   .services__container {
     .services__title {
-      font-size: 34px;
+	    font-size: 48px;
       font-family: $main-font;
       color: #000000;
       font-weight: 700;
       line-height: 1.2;
       letter-spacing: 0px;
       text-align: center;
-      margin-bottom: 63px;
-    }
+	    margin-bottom: 8px;
+	  } 
+	
+	  .services__subtitle {
+		  margin: 0 auto;
+		  color: $text-color;
+		  font-size: 16px;
+		  font-family: "Montserrat", sans-serif;
+		  font-weight: 500;
+		  font-style: normal;
+		  line-height: 1.5;
+		  letter-spacing: 0px;
+		  text-align: center;
+		  margin-bottom: 40px;
+      }
     .services__inner {
       display: flex;
       place-content: center;
@@ -1244,6 +1557,21 @@ header {
         }
       }
     }
+																																																																																																																																																																																																																																																															    .services__note {
+																																																																																																																																																																																																																																																															    	max-width: 1210px;
+																																																																																																																																																																																																																																																															    	margin: 36px auto 0;
+																																																																																																																																																																																																																																																															    	padding: 18px 22px;
+																																																																																																																																																																																																																																																															    	border: 1px solid rgba($main-color, 0.35);
+																																																																																																																																																																																																																																																															    	border-left: 3px solid $main-color;
+																																																																																																																																																																																																																																																															    	border-radius: 12px;
+																																																																																																																																																																																																																																																															    	background-color: rgba($main-color, 0.07);
+																																																																																																																																																																																																																																																															    	color: $text-color--dark;
+																																																																																																																																																																																																																																																															    	font-family: $main-font;
+																																																																																																																																																																																																																																																															    	font-size: 14px;
+																																																																																																																																																																																																																																																															    	font-weight: 400;
+																																																																																																																																																																																																																																																															    	line-height: 1.65;
+																																																																																																																																																																																																																																																															    	text-align: left;
+																																																																																																																																																																																																																																																															    }
   }
 }
 
@@ -1259,9 +1587,24 @@ header {
       font-style: normal;
       line-height: 1.2;
       letter-spacing: 0px;
-      font-size: 34px;
+	    font-size: 48px;
       color: $not-white;
-      margin-bottom: 82px;
+	    margin-bottom: 50px;
+	
+		  &--with-subtitle {
+			  margin-bottom: 8px;
+		}
+	}
+	
+	.qr__subtitle {
+		max-width: 520px;
+		margin: 0 auto 40px;
+		padding: 0 20px;
+		color: $text-color;
+		font-family: $main-font;
+		font-size: 16px;
+		font-weight: 500;
+		line-height: 1.5;
     }
     .qr__inner {
       max-width: 1064px;
@@ -1348,7 +1691,7 @@ header {
   margin-bottom: 106px;
   .faq__container {
     .faq__title {
-      font-size: 34px;
+	    font-size: 48px;
       font-family: $main-font;
       color: #000000;
       font-weight: 700;
@@ -1634,6 +1977,9 @@ footer {
               background-position: center;
             }
           }
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          &:hover {
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          	color: $main-color;
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																														          }
         }
       }
       .footer__open-hours {
@@ -1709,6 +2055,29 @@ footer {
     .footer__bottom {
       border-top: 1px solid $text-color;
       padding-top: 20px;
+	.footer__privacy {
+			text-align: center;
+			color: $text-color;
+			font-family: $sec-font;
+			font-size: 13px;
+			font-weight: 400;
+			line-height: 1.2;
+			letter-spacing: 0px;
+	
+			&:nth-of-type(2) {
+				margin-bottom: 12px;
+			}
+	
+			a {
+				color: $main-color--light;
+				text-decoration: underline;
+				text-underline-offset: 3px;
+	
+				&:hover {
+					color: $main-color;
+				}
+			}
+		}
       .footer__copyright {
         text-align: center;
         color: $text-color;
@@ -1722,6 +2091,173 @@ footer {
   }
 }
 
+//privacy page
+.privacy-page {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	background-color: $sec-color;
+	color: $not-white;
+
+	.privacy-page__header .header__container {
+		max-width: 1100px;
+		align-items: center;
+	}
+
+	.header__logo-img {
+		opacity: 1;
+	}
+
+	.privacy-page__back,
+	.privacy-page__footer a {
+		color: $main-color--light;
+		font-family: $main-font;
+		font-size: 15px;
+		font-weight: 600;
+		text-underline-offset: 4px;
+		transition: color 0.2s ease;
+
+		&:hover {
+			color: $main-color;
+			text-decoration: underline;
+		}
+	}
+
+	.privacy-page__main {
+		flex: 1;
+		padding: 64px 24px 96px;
+	}
+
+	.privacy-policy {
+		width: 100%;
+		max-width: 860px;
+		margin: 0 auto;
+	}
+
+	.privacy-policy__intro {
+		margin-bottom: 48px;
+	}
+
+	.privacy-policy__updated {
+		color: $main-color;
+		font-family: $main-font;
+		font-size: 14px;
+		letter-spacing: 0.03em;
+	}
+
+	.privacy-policy__title {
+		margin: 16px 0 20px;
+		color: $not-white;
+		font-family: $main-font;
+		font-size: clamp(36px, 5vw, 52px);
+		font-weight: 600;
+		line-height: 1.12;
+
+		&:lang(uk) {
+			max-width: 756px;
+		}
+	}
+
+	.privacy-policy__lead {
+		max-width: 760px;
+		color: #e4e6eb;
+		font-family: $sec-font;
+		font-size: 21px;
+		line-height: 1.65;
+	}
+
+	.privacy-policy__section {
+		padding: 30px 0;
+		border-top: 1px solid rgba($text-color, 0.35);
+
+		h2 {
+			margin-bottom: 14px;
+			color: $main-color--light;
+			font-family: $main-font;
+			font-size: 24px;
+			font-weight: 600;
+			line-height: 1.3;
+		}
+
+		p,
+		li {
+			color: #e4e6eb;
+			font-family: $sec-font;
+			font-size: 18px;
+			line-height: 1.7;
+		}
+
+		p+p {
+			margin-top: 12px;
+		}
+
+		ul {
+			display: grid;
+			gap: 10px;
+			margin: 16px 0;
+
+			li {
+				position: relative;
+				padding-left: 22px;
+
+				&::before {
+					position: absolute;
+					top: 0.78em;
+					left: 2px;
+					width: 6px;
+					height: 6px;
+					border-radius: 50%;
+					background-color: $main-color;
+					content: "";
+				}
+			}
+		}
+
+		a {
+			color: $main-color--light;
+			text-decoration: underline;
+			text-underline-offset: 3px;
+
+			&:hover {
+				color: $main-color;
+			}
+		}
+	}
+
+	.privacy-policy__contact {
+		padding: 30px 32px;
+		border: 1px solid rgba($main-color, 0.45);
+		border-left: 3px solid $main-color;
+		background-color: $sec-color--light;
+	}
+
+	.privacy-page__footer {
+		border-top: 1px solid rgba($text-color, 0.35);
+
+		.footer__container {
+			display: flex;
+			position: relative;
+			max-width: 1100px;
+			align-items: center;
+			justify-content: flex-end;
+			gap: 20px;
+			padding: 20px 0;
+			color: $text-color;
+			font-family: $sec-font;
+			font-size: 14px;
+
+			.footer__copyright {
+				position: absolute;
+				left: 50%;
+				transform: translateX(-50%);
+				margin: 0;
+				white-space: nowrap;
+			}
+		}
+	}
+}
+
+//reveal-hide
 img {
   color: transparent;
   opacity: 0;
@@ -1917,10 +2453,15 @@ img.is-loaded {
           gap: 30px;
           .nav-socials__link {
             display: initial;
+              .nav-socials__icon {
+              border: 1px solid $main-color;
+              border-radius: 10px;
+              width: 48px;
+              height: 48px;
+            }
           }
         }
         .header__nav-contact {
-          display: flex;
           font-size: 16px;
           max-width: 280px;
           display: flex;
@@ -1936,22 +2477,12 @@ img.is-loaded {
           border-radius: 15px;
           border: none;
           margin-bottom: 40px;
-          padding: 23px 92px;
+          padding: 26px 70px;
           &:lang(ru) {
             padding: 23px 51px;
           }
           &:lang(uk) {
             padding: 23px 50px;
-          }
-        }
-        .header__nav-socials {
-          .nav-socials__link {
-            .nav-socials__icon {
-              border: 1px solid $main-color;
-              border-radius: 10px;
-              width: 48px;
-              height: 48px;
-            }
           }
         }
       }
@@ -2035,6 +2566,15 @@ img.is-loaded {
     }
   }
 
+  .how {
+  	.how__container {
+  		.how__steps {
+  			.how__step-title {
+  				max-width: 136px;
+  			}
+  		}
+  	}
+  }
   footer {
     .footer__container {
       .footer__top {
@@ -2069,6 +2609,13 @@ img.is-loaded {
           }
         }
       }
+																																																																																																																																																																																																																																																															      .footer__bottom {
+																																																																																																																																																																																																																																																															      	.footer__privacy {
+																																																																																																																																																																																																																																																															      		&:first-of-type {
+																																																																																																																																																																																																																																																															      			margin-bottom: 12px;
+																																																																																																																																																																																																																																																															      		}
+																																																																																																																																																																																																																																																															      	}
+																																																																																																																																																																																																																																																															      }
     }
   }
 
@@ -2110,6 +2657,17 @@ img.is-loaded {
   }
 }
 
+@media (max-width: 1279px), (pointer: coarse) {
+	.hero .hero__photo {
+		display: block;
+		background-image: url("../img/hero-grad.webp");
+	}
+
+	.hero .hero__water-canvas {
+		display: none;
+	}
+}
+
 @media (max-width: 1023px) {
   .popup {
     .popup__inner {
@@ -2143,6 +2701,67 @@ img.is-loaded {
       }
     }
   }
+  .how {
+	  padding: 52px 0;
+
+	  .how__container {
+		  .how__title {
+			  font-size: 38px;
+		  }
+
+      .how__intro{
+        font-size: 15px;
+      }
+
+		  .how__steps {
+			  grid-template-columns: 1fr;
+			  gap: 26px;
+			  max-width: 620px;
+			  margin-top: 42px;
+
+			  &::before {
+				  top: 27px;
+				  right: auto;
+				  bottom: 27px;
+				  left: 27px;
+				  width: 1px;
+				  height: auto;
+			  }
+
+			  .how__step {
+				  display: grid;
+				  grid-template-columns: 56px minmax(0, 1fr);
+				  gap: 16px;
+			  }
+
+			  .how__step-number {
+				  margin-bottom: 0;
+			  }
+
+			  .how__step-content {
+				  padding-top: 2px;
+			  }
+
+			  .how__step-title {
+				  font-size: 17px;
+				  max-width: initial;
+			  }
+
+			  .how__step-text {
+				  max-width: none;
+				  font-size: 14px;
+			  }
+		  }
+	  }
+  }
+
+  .services {
+	.services__container {
+		.services__note {
+			font-size: 13px;
+		}
+	}
+  }
   .faq {
     .faq__container {
       .faq__inner {
@@ -2153,8 +2772,27 @@ img.is-loaded {
 }
 
 @media (max-width: 743px) {
+
   .hero {
     .hero__container {
+	    .hero__actions {
+			  gap: 12px;
+			  align-items: stretch;
+			  .hero__button,
+			  .hero__packages-link {
+				  box-sizing: border-box;
+          font-size: 15px;
+			  }
+        .hero__button{
+          padding: 24px 65px;
+        }
+        .hero__packages-link{
+          padding: 22px 25px;
+        }
+		  }
+      .hero__trust-line{
+        font-size: 13px;
+      }
       .hero__title.reveal-x,
       .hero__subtitle.reveal-x,
       .hero__button.reveal-x {
@@ -2174,6 +2812,12 @@ img.is-loaded {
       .header__actions {
         .header__contact-btn {
           display: none;
+        }
+      }
+      .header__nav{
+        .header__nav-contact {
+          padding: 24px 65px;
+          font-size: 15px;
         }
       }
     }
@@ -2212,9 +2856,32 @@ img.is-loaded {
 }
 
 @media (max-width: 599px) {
+
+  header{
+    .header__container {
+      .header__nav {
+        .header__nav-list {
+          .header__nav-item {
+            .header__nav-link {
+              font-size: 20px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .hero{
+    .hero__container {
+      .hero__subtitle {
+        margin-bottom: 25px;
+      }
+    }
+  }
   .qr {
     display: none;
   }
+
 }
 
 @media (max-width: 440px) {
@@ -2292,6 +2959,7 @@ img.is-loaded {
       max-width: calc(100% - 80px);
       .header__nav {
         .header__nav-list {
+		gap: 92px;
           .header__nav-item {
             .header__nav-link {
               font-size: 21px;
@@ -2313,17 +2981,15 @@ img.is-loaded {
   .hero {
     .hero__container {
       .hero__title {
-        font-size: 61px;
+        font-size: 74px;
       }
+
       .hero__subtitle {
-        font-size: 18px;
-        max-width: 440px;
+        font-size: 20px;
+
         &:lang(ru) {
           max-width: 452px;
         }
-      }
-      .hero__button {
-        font-size: 17px;
       }
     }
   }
@@ -2453,10 +3119,7 @@ img.is-loaded {
   }
 
   .services {
-    .services__container {
-      .services__title {
-        font-size: 33px;
-      }
+	  .services__container {
       .services__inner {
         .service__card {
           .service__card-list {
@@ -2475,19 +3138,8 @@ img.is-loaded {
     }
   }
 
-  .qr {
-    .qr__container {
-      .qr__title {
-        font-size: 33px;
-      }
-    }
-  }
-
   .faq {
-    .faq__container {
-      .faq__title {
-        font-size: 33px;
-      }
+	  .faq__container {
       .faq__inner {
         .faq__content {
           .faq__accordion {
@@ -2591,6 +3243,7 @@ img.is-loaded {
       }
     }
   }
+  
   .popup {
     .popup__inner {
       .popup__content {
@@ -2647,16 +3300,10 @@ img.is-loaded {
   .hero {
     .hero__container {
       .hero__title {
-        font-size: 58px;
+		    font-size: 71px;
       }
       .hero__subtitle {
-        font-size: 18px;
-        max-width: 476px;
-      }
-      .hero__button {
-        font-size: 16px;
-        max-width: 280px;
-        padding: 24px;
+		    font-size: 20px;
       }
     }
   }
@@ -2781,10 +3428,26 @@ img.is-loaded {
     }
   }
 
+  .how {
+  	.how__container {
+  		.how__title {
+  			font-size: 45px;
+  		}
+
+  		.how__intro {
+  			font-size: 15px;
+  		}
+  	}
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 32px;
+		font-size: 45px;
+		}
+		
+		.services__subtitle {
+			font-size: 15px;
       }
       .services__inner {
         .service__card {
@@ -2813,7 +3476,11 @@ img.is-loaded {
   .qr {
     .qr__container {
       .qr__title {
-        font-size: 32px;
+		font-size: 45px;
+		}
+		
+		.qr__subtitle {
+			font-size: 15px;
       }
       .qr__inner {
         .qr__card {
@@ -2828,7 +3495,7 @@ img.is-loaded {
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 32px;
+		font-size: 45px;
       }
       .faq__inner {
         .faq__content {
@@ -2998,20 +3665,15 @@ img.is-loaded {
   .hero {
     .hero__container {
       .hero__title {
-        font-size: 56px;
+			  font-size: 68px;
       }
       .hero__subtitle {
-        font-size: 17px;
-        max-width: 414px;
+		    font-size: 18px;
+			  max-width: 568px;
         &:lang(ru) {
           max-width: 428px;
         }
-      }
-      .hero__button {
-        font-size: 16px;
-        max-width: 280px;
-        padding: 23px;
-      }
+			}
     }
   }
 
@@ -3139,10 +3801,26 @@ img.is-loaded {
     }
   }
 
+  .how {
+  	.how__container {
+  		.how__title {
+  			font-size: 42px;
+  		}
+
+  		.how__intro {
+  			font-size: 15px;
+  		}
+  	}
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 32px;
+		    font-size: 42px;
+		}
+		
+		.services__subtitle {
+			font-size: 15px;
       }
       .services__inner {
         gap: 60px;
@@ -3182,7 +3860,11 @@ img.is-loaded {
   .qr {
     .qr__container {
       .qr__title {
-        font-size: 32px;
+		    font-size: 42px;
+		}
+		
+		.qr__subtitle {
+			font-size: 15px;
       }
       .qr__inner {
         max-width: 662px;
@@ -3212,7 +3894,7 @@ img.is-loaded {
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 32px;
+		    font-size: 42px;
       }
       .faq__inner {
         .faq__content {
@@ -3462,20 +4144,15 @@ img.is-loaded {
   .hero {
     .hero__container {
       .hero__title {
-        font-size: 52px;
+		    font-size: 65px;
       }
       .hero__subtitle {
-        max-width: 390px;
-        font-size: 16px;
+		    max-width: 538px;
+        font-size: 17px;
         &:lang(ru) {
           max-width: 402px;
         }
-      }
-      .hero__button {
-        font-size: 16px;
-        max-width: 280px;
-        padding: 23px;
-      }
+			}
     }
   }
 
@@ -3619,10 +4296,25 @@ img.is-loaded {
     }
   }
 
+  .how {
+  	.how__container {
+  		.how__title {
+  			font-size: 40px;
+  		}
+
+  		.how__intro {
+  			font-size: 15px;
+  		}
+  	}
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 31px;
+        font-size: 40px;
+      }
+      .services__subtitle {
+        font-size: 15px;
       }
       .services__inner {
         gap: 30px;
@@ -3656,7 +4348,10 @@ img.is-loaded {
   .qr {
     .qr__container {
       .qr__title {
-        font-size: 31px;
+        font-size: 40px;
+      }
+      .qr__subtitle {
+        font-size: 15px;
       }
       .qr__inner {
         max-width: 514px;
@@ -3686,7 +4381,7 @@ img.is-loaded {
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 31px;
+        font-size: 40px;
       }
       .faq__inner {
         .faq__content {
@@ -3929,7 +4624,6 @@ img.is-loaded {
       }
       .header__nav {
         .header__nav-contact {
-          padding: 24px 90px;
           &:lang(uk) {
             padding: 22px 50px;
           }
@@ -3945,14 +4639,13 @@ img.is-loaded {
     .hero__container {
       margin: auto;
       place-items: center;
+      width: initial;
       .hero__title {
-        font-size: 48px;
-        text-align: center;
+        font-size: 60px;
       }
       .hero__subtitle {
-        max-width: 366px;
-        font-size: 15px;
-        text-align: center;
+        font-size: 16px;
+        max-width: 506px;
         &:lang(ru) {
           max-width: 296px;
         }
@@ -4111,10 +4804,24 @@ img.is-loaded {
     }
   }
 
+  .how{
+    .how__container {
+      .how__title {
+        font-size: 38px;
+      }
+      .how__intro {
+        font-size: 14px;
+      }
+    }
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 30px;
+        font-size: 38px;
+      }
+      .services__subtitle {
+        font-size: 14px;
       }
       .services__inner {
         gap: 30px;
@@ -4164,7 +4871,11 @@ img.is-loaded {
   .qr {
     .qr__container {
       .qr__title {
-        font-size: 30px;
+        font-size: 38px;
+      }
+      .qr__subtitle {
+        max-width: 480px;
+        font-size: 14px;
       }
       .qr__inner {
         max-width: 514px;
@@ -4194,7 +4905,7 @@ img.is-loaded {
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 30px;
+        font-size: 38px;
       }
       .faq__inner {
         .faq__content {
@@ -4452,7 +5163,8 @@ img.is-loaded {
       }
       .header__nav {
         .header__nav-contact {
-          padding: 24px 90px;
+          padding: 25px 55px;
+          font-size: 14px;
           &:lang(uk) {
             padding: 22px 50px;
           }
@@ -4470,11 +5182,11 @@ img.is-loaded {
       place-items: center;
       width: initial;
       .hero__title {
-        font-size: 48px;
+        font-size: 55px;
         text-align: center;
       }
       .hero__subtitle {
-        max-width: 238px;
+        max-width: 361px;
         font-size: 15px;
         text-align: center;
         &:lang(ru) {
@@ -4484,16 +5196,27 @@ img.is-loaded {
           max-width: 296px;
         }
       }
-      .hero__button {
-        font-size: 16px;
-        max-width: 280px;
-        padding: 22px 90px;
-        &:lang(ru) {
-          padding: 22px 51px;
+      .hero__actions{
+        .hero__button {
+          font-size: 15px;
+          max-width: 280px;
+          padding: 14px 52px;
+          white-space: nowrap;
+          &:lang(ru) {
+            padding: 22px 51px;
+          }
+          &:lang(uk) {
+            padding: 22px 50px;
+          }
         }
-        &:lang(uk) {
-          padding: 22px 50px;
+        .hero__packages-link{
+          padding: 14px 36px;
+          font-size: 15px;
+          gap: 4px;
         }
+      }
+      .hero__trust-line{
+        font-size: 12px;
       }
     }
   }
@@ -4635,10 +5358,25 @@ img.is-loaded {
     }
   }
 
+  .how {
+  	.how__container {
+  		.how__title {
+  			font-size: 37px;
+  		}
+
+  		.how__intro {
+  			font-size: 14px;
+  		}
+  	}
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 30px;
+        font-size: 37px;
+      }
+      .services__subtitle {
+        font-size: 14px;
       }
       .services__inner {
         gap: 30px;
@@ -4688,8 +5426,7 @@ img.is-loaded {
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 30px;
-        text-align: center;
+        font-size: 37px;
       }
       .faq__inner {
         .faq__content {
@@ -4919,6 +5656,12 @@ img.is-loaded {
       }
     }
   }
+
+  .privacy-page{
+    .privacy-policy__title{
+      font-size: 33px;
+    }
+  }
 }
 
 @media (390px <= width < 440px) {
@@ -4953,8 +5696,8 @@ img.is-loaded {
           right: 0;
         }
         .header__nav-contact {
-          font-size: 15px;
-          padding: 22px 88px;
+          font-size: 14px;
+          padding: 24px 43px;
           &:lang(ru) {
             padding: 22px 54px;
           }
@@ -4971,12 +5714,12 @@ img.is-loaded {
       place-items: center;
       width: initial;
       .hero__title {
-        font-size: 43px;
+        font-size: 50px;
         text-align: center;
       }
       .hero__subtitle {
-        max-width: 238px;
-        font-size: 15px;
+        max-width: 334px;
+        font-size: 14px;
         text-align: center;
         &:lang(ru) {
           max-width: 296px;
@@ -4985,15 +5728,27 @@ img.is-loaded {
           max-width: 276px;
         }
       }
-      .hero__button {
-        font-size: 15px;
-        padding: 22px 88px;
-        &:lang(ru) {
-          padding: 22px 54px;
+      .hero__actions{
+        .hero__button {
+          font-size: 14px;
+          max-width: 280px;
+          padding: 14px 43px;
+          white-space: nowrap;
+          &:lang(ru) {
+            padding: 20px 51px;
+          }
+          &:lang(uk) {
+            padding: 20px 50px;
+          }
         }
-        &:lang(uk) {
-          padding: 22px 53px;
+        .hero__packages-link{
+          padding: 14px 30px;
+          font-size: 14px;
+          gap: 4px;
         }
+      }
+      .hero__trust-line{
+        font-size: 11px;
       }
     }
   }
@@ -5120,10 +5875,24 @@ img.is-loaded {
     }
   }
 
+  .how{
+    .how__container {
+      .how__title {
+        font-size: 36px;
+      }
+      .how__intro {
+        font-size: 13px;
+      }
+    }
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 28px;
+        font-size: 36px;
+      }
+      .services__subtitle {
+        font-size: 13px;
       }
       .services__inner {
         gap: 30px;
@@ -5165,13 +5934,16 @@ img.is-loaded {
           }
         }
       }
+      .services__note{
+        font-size: 12px;
+      }
     }
   }
 
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 28px;
+        font-size: 36px;
       }
       .faq__inner {
         .faq__content {
@@ -5380,6 +6152,12 @@ img.is-loaded {
       }
     }
   }
+
+  .privacy-page{
+    .privacy-policy__title{
+      font-size: 29px;
+    }
+  }
 }
 
 @media (375px <= width < 390px) {
@@ -5413,8 +6191,8 @@ img.is-loaded {
           right: 0;
         }
         .header__nav-contact {
-          font-size: 15px;
-          padding: 22px 83px;
+          font-size: 13px;
+          padding: 24px 42px;
           &:lang(ru) {
             padding: 22px 45px;
           }
@@ -5431,12 +6209,12 @@ img.is-loaded {
       place-items: center;
       width: initial;
       .hero__title {
-        font-size: 40px;
+        font-size: 45px;
         text-align: center;
       }
       .hero__subtitle {
-        max-width: 222px;
-        font-size: 14px;
+        max-width: 310px;
+        font-size: 13px;
         text-align: center;
         &:lang(ru) {
           max-width: 276px;
@@ -5445,15 +6223,27 @@ img.is-loaded {
           max-width: 258px;
         }
       }
-      .hero__button {
-        font-size: 15px;
-        padding: 22px 83px;
-        &:lang(ru) {
-          padding: 22px 45px;
+      .hero__actions{
+        .hero__button {
+          font-size: 13px;
+          max-width: 280px;
+          padding: 15px 42px;
+          white-space: nowrap;
+          &:lang(ru) {
+            padding: 20px 51px;
+          }
+          &:lang(uk) {
+            padding: 20px 50px;
+          }
         }
-        &:lang(uk) {
-          padding: 22px 44px;
+        .hero__packages-link{
+          padding: 15px 28px;
+          font-size: 13px;
+          gap: 4px;
         }
+      }
+      .hero__trust-line{
+        font-size: 10px;
       }
     }
   }
@@ -5587,10 +6377,24 @@ img.is-loaded {
     }
   }
 
+  .how{
+    .how__container {
+      .how__title {
+        font-size: 35px;
+      }
+      .how__intro {
+        font-size: 13px;
+      }
+    }
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 26px;
+        font-size: 35px;
+      }
+      .services__subtitle {
+        font-size: 13px;
       }
       .services__inner {
         gap: 30px;
@@ -5640,13 +6444,16 @@ img.is-loaded {
           }
         }
       }
+      .services__note{
+        font-size: 12px;
+      }
     }
   }
 
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 28px;
+        font-size: 35px;
       }
       .faq__inner {
         .faq__content {
@@ -5854,7 +6661,73 @@ img.is-loaded {
       }
     }
   }
+
+  .privacy-page{
+    .privacy-policy__title{
+      font-size: 28px;
+    }
+  }
 }
+
+@media (max-width: 640px) {
+  .privacy-page {
+    .privacy-page__header {
+      .header__container {
+        max-width: calc(100% - 40px);
+        padding: 10px 0;
+      }
+    }
+
+    .privacy-page__back {
+      font-size: 13px;
+    }
+
+    .privacy-page__main {
+      padding: 42px 22px 64px;
+    }
+
+    .privacy-policy__intro {
+      margin-bottom: 34px;
+    }
+
+    .privacy-policy__lead {
+      font-size: 18px;
+    }
+
+    .privacy-policy__section {
+      padding: 24px 0;
+
+      h2 {
+        font-size: 21px;
+      }
+
+      p,
+      li {
+        font-size: 16px;
+      }
+    }
+
+    .privacy-policy__contact {
+      padding: 24px 20px;
+    }
+
+    .privacy-page__footer {
+      .footer__container {
+        max-width: calc(100% - 40px);
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding: 18px 0;
+
+        .footer__copyright {
+          position: static;
+          transform: none;
+        }
+      }
+    }
+  }
+}
+
 
 @media (0 < width < 375px) {
   #about {
@@ -5887,8 +6760,8 @@ img.is-loaded {
           right: 0;
         }
         .header__nav-contact {
-          font-size: 14px;
-          padding: 22px 83px;
+          font-size: 13px;
+          padding: 23px 38px;
           &:lang(ru) {
             padding: 22px 47px;
           }
@@ -5905,12 +6778,12 @@ img.is-loaded {
       place-items: center;
       width: initial;
       .hero__title {
-        font-size: 38px;
+        font-size: 45px;
         text-align: center;
       }
       .hero__subtitle {
-        max-width: 222px;
-        font-size: 14px;
+        max-width: 310px;
+        font-size: 13px;
         text-align: center;
         &:lang(ru) {
           max-width: 276px;
@@ -5919,15 +6792,27 @@ img.is-loaded {
           max-width: 258px;
         }
       }
-      .hero__button {
-        font-size: 14px;
-        padding: 22px 83px;
-        &:lang(ru) {
-          padding: 22px 47px;
+      .hero__actions{
+        .hero__button {
+          font-size: 13px;
+          max-width: 280px;
+          padding: 14px 38px;
+          white-space: nowrap;
+          &:lang(ru) {
+            padding: 20px 51px;
+          }
+          &:lang(uk) {
+            padding: 20px 50px;
+          }
         }
-        &:lang(uk) {
-          padding: 22px 46px;
+        .hero__packages-link{
+          padding: 14px 26px;
+          font-size: 13px;
+          gap: 4px;
         }
+      }
+      .hero__trust-line{
+        font-size: 10px;
       }
     }
   }
@@ -6056,10 +6941,24 @@ img.is-loaded {
     }
   }
 
+  .how{
+    .how__container {
+      .how__title {
+        font-size: 35px;
+      }
+      .how__intro {
+        font-size: 13px;
+      }
+    }
+  }
+
   .services {
     .services__container {
       .services__title {
-        font-size: 26px;
+        font-size: 35px;
+      }
+      .services__subtitle {
+        font-size: 13px;
       }
       .services__inner {
         gap: 30px;
@@ -6113,13 +7012,16 @@ img.is-loaded {
           }
         }
       }
+      .services__note{
+        font-size: 12px;
+      }
     }
   }
 
   .faq {
     .faq__container {
       .faq__title {
-        font-size: 26px;
+        font-size: 35px;
       }
       .faq__inner {
         .faq__content {
@@ -6329,29 +7231,16 @@ img.is-loaded {
       }
     }
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  .popup[open],
-  .popup[open]::backdrop {
-    animation: none;
-  }
-
-  .reveal-y,
-  .reveal-x,
-  .reveal-y.is-visible,
-  .reveal-x.is-visible,
-  .reveal-x.reveal-from-right.is-visible {
-    opacity: 1;
-    translate: none;
-    animation: none;
-  }
-}
-
-@media print {
-  .popup,
-  .header__burger,
-  .header__overlay {
-    display: none !important;
+  .privacy-page{
+    .privacy-page__back{
+      font-size: 12px;
+    }
+    .privacy-policy__updated{
+      font-size: 13px;
+    }
+    .privacy-policy__title{
+      font-size: 27px;
+    }
   }
 }
