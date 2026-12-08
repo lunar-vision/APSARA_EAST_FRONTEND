@@ -1865,7 +1865,6 @@ header {
 
 footer {
   background-color: $sec-color;
-  padding-bottom: env(safe-area-inset-bottom);
   .footer__container {
     max-width: calc(100% - 80px);
     margin: 0 auto;

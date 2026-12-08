@@ -1611,7 +1611,6 @@ header .header__container .header__actions .header__contact-btn:active {
 
 footer {
   background-color: #010e1c;
-  padding-bottom: env(safe-area-inset-bottom);
 }
 footer .footer__container {
   max-width: calc(100% - 80px);
