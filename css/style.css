@@ -889,11 +889,6 @@ header .header__container .header__actions .header__contact-btn:active {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero .hero__container .hero__scroll-plane {
-    opacity: 0.7;
-    transform: translateY(5px) rotate(135deg);
-    animation: none;
-  }
   .popup[open],
   .popup[open]::backdrop {
     animation: none;
