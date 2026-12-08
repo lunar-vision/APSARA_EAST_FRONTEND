@@ -12,6 +12,7 @@ html {
   -webkit-overflow-scrolling: touch;
   scrollbar-gutter: stable;
   overscroll-behavior-x: none;
+  background: #010e1c;
 }
 
 body {
@@ -24,6 +25,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   opacity: 0;
   transition: opacity 0.3s ease;
+  background: white;
 }
 body.fonts-loaded {
   opacity: 1;
