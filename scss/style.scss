@@ -21,7 +21,7 @@ html {
   -webkit-overflow-scrolling: touch;
   scrollbar-gutter: stable;
   overscroll-behavior-x: none;
-  background: $sec-color;
+  // background: $sec-color;
 }
 
 body {
@@ -34,10 +34,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
   opacity: 0;
   transition: opacity 0.3s ease;
-  background: white;
   &.fonts-loaded {
     opacity: 1;
   }
+}
+
+section{
+  // background: white;
 }
 
 body > main {
