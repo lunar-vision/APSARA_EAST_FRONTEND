@@ -6646,3 +6646,51 @@ footer .footer__bottom .footer__privacy {
     }
   }
 }
+
+#lead-form {
+  .form__consent {
+    display: flex;
+    place-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 14px;
+    color: $text-color--dark;
+    font-family: $main-font;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.45;
+
+    .form__consent-checkbox {
+      flex: 0 0 18px;
+      width: 18px;
+      height: 18px;
+      margin-top: 1px;
+      accent-color: $main-color;
+      cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid $text-color--dark;
+        outline-offset: 3px;
+      }
+    }
+
+    .form__consent-copy {
+      display: inline;
+
+      a {
+        color: $text-color--dark;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+
+        &:hover {
+          color: $main-color;
+        }
+      }
+    }
+
+    label {
+      cursor: pointer;
+    }
+  }
+}

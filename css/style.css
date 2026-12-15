@@ -4926,4 +4926,44 @@ footer .footer__bottom .footer__privacy a:hover {
   .privacy-page .privacy-policy__title {
     font-size: 27px;
   }
+}
+
+#lead-form .form__consent {
+  display: flex;
+  place-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 14px;
+  color: #515151;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+#lead-form .form__consent .form__consent-checkbox {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  accent-color: #e8a93d;
+  cursor: pointer;
+}
+#lead-form .form__consent .form__consent-checkbox:focus-visible {
+  outline: 2px solid #515151;
+  outline-offset: 3px;
+}
+#lead-form .form__consent .form__consent-copy {
+  display: inline;
+}
+#lead-form .form__consent .form__consent-copy a {
+  color: #515151;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+#lead-form .form__consent .form__consent-copy a:hover {
+  color: #e8a93d;
+}
+#lead-form .form__consent label {
+  cursor: pointer;
 }/*# sourceMappingURL=style.css.map */
